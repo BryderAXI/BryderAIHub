@@ -1,0 +1,11 @@
+azure:
+  productie:
+    function_url: "https://your-production-function.azurewebsites.net/api/classify"
+    api_key: "your-api-key-here"
+  hr:
+    function_url: "https://your-hr-function.azurewebsites.net/api/classify"
+    api_key: "your-api-key-here"
+
+application:
+  window_size: [1200, 900]
+  supported_formats: [".pdf", ".png", ".jpg", ".jpeg", ".tiff", ".bmp"]
